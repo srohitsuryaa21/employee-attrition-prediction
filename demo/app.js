@@ -27,10 +27,10 @@ function draw() {
   $('#risk').textContent = pct(p); $('#fill').style.width = p * 100 + '%';
   $('#say').textContent = `The model estimates ${pct(p)} for this person, ${r > 1.15 ? num(r, 1) + ' times the average' : r < .87 ? 'below the average' : 'close to the average'}.`;
   const why = reasons(data, e).slice(0, 8), top = Math.max(1, ...why.map(w => Math.abs(w[1])));
-  bars($('#why'), why.length ? why.map(([l, v]) => ({label:l, v, text:(v > 0 ? '+' : '−') + num(Math.abs(v), 2), color:v > 0 ? 'var(--s2)' : 'var(--s1)'})) : [], {max:top, label:190});
+  bars($('#why'), why.length ? why.map(([l, v]) => ({label:l, v, text:(v > 0 ? '+' : '−') + num(Math.abs(v), 2), color:v > 0 ? 'var(--s1)' : 'var(--s2)'})) : [], {max:top, label:190});
   if (!why.length) $('#why').innerHTML = '<p>Nothing yet. Move a slider on the left, or pick “New and stretched”.</p>';
 }
-$('#grid').innerHTML = data.test.map(([p, y]) => `<i data-p="${p}" data-y="${y}" style="width:13px;height:13px;border-radius:4px;background:${y ? 'var(--s2)' : '#5b5850'}"></i>`).join('');
+$('#grid').innerHTML = data.test.map(([p, y]) => `<i data-p="${p}" data-y="${y}" style="width:13px;height:13px;border-radius:4px;background:${y ? 'var(--s1)' : '#5b5850'}"></i>`).join('');
 $('#grid').onpointermove = e => e.target.dataset.p ? showTip(e, `Estimated ${pct(+e.target.dataset.p)}<br>${e.target.dataset.y === '1' ? 'Left' : 'Stayed'}`) : hideTip();
 $('#grid').onpointerleave = hideTip;
 range('#cut', v => {
