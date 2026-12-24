@@ -1,4 +1,6 @@
 # Employee Attrition Rate Prediction
+
+**[Try the live demo](https://srohitsuryaa21.github.io/employee-attrition-prediction/)**
 ### A Machine Learning Approach to HR Analytics
 
 ![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)

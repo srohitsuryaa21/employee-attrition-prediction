@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Employee Attrition · Live demo</title>
+<meta name="description" content="Change an employee's situation and see how a logistic regression trained on IBM's HR dataset reacts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23d7b8ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="kit.css">
+<style>:root{--accent:#d7b8ff}#controls label.f input{height:16px}</style>
+</head>
+<body>
+<header class="top"><i></i><b>Employee Attrition</b><span>Live demo · IBM’s public HR dataset</span>
+<nav><a href="https://github.com/srohitsuryaa21/employee-attrition-prediction">Code</a><a href="https://rohitsuryaa.com/work/employee-attrition/">Case study</a><a href="https://rohitsuryaa.com/">Rohit Suryaa</a></nav></header>
+<main>
+<aside>
+<h1>What makes someone leave?</h1>
+<div id="who"></div>
+<div id="controls" style="display:grid;gap:11px"></div>
+<p class="note">Trained on IBM’s fictional HR dataset of 1,470 people. It shows patterns, not causes, and should never decide anything about a real person.</p>
+</aside>
+<section class="stage">
+<div class="card" style="flex:none"><div class="row" style="align-items:center;gap:30px"><div style="flex:0 0 auto"><strong id="risk" style="font:400 76px/1 Instrument,serif;color:var(--accent)"></strong></div><div><h2 id="say"></h2><div style="position:relative;height:12px;border-radius:6px;background:var(--card-2);margin:12px 0 6px"><i id="fill" style="position:absolute;inset:0 auto 0 0;border-radius:6px;background:var(--accent)"></i><i style="position:absolute;left:16.1%;top:-5px;bottom:-5px;width:2px;background:var(--text)"></i></div><small>The white line is the average: 16 in 100 people left.</small></div></div></div>
+<div class="row fill">
+<div class="card" style="display:flex;flex-direction:column;overflow:auto"><div class="head"><h2>What moves this estimate</h2><small>compared with a typical employee</small></div><div id="why"></div><div class="key" style="margin-top:12px"><span><i class="sw" style="background:var(--s2)"></i>pushes towards leaving</span><span><i class="sw" style="background:var(--s1)"></i>pushes towards staying</span></div></div>
+<div class="card" style="display:flex;flex-direction:column"><div class="head"><h2>Where would you draw the line?</h2></div><label class="f">Flag people above<output></output><input type="range" id="cut" min="5" max="80" value="50"></label><p id="cutsay" style="margin:12px 0"></p><div id="grid" style="display:flex;flex-wrap:wrap;gap:3px;align-content:flex-start"></div><div class="key" style="margin-top:auto;padding-top:12px"><span><i class="sw" style="background:var(--s2)"></i>left</span><span><i class="sw" style="background:#5b5850"></i>stayed</span><span>outlined = flagged</span></div></div>
+</div>
+</section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
