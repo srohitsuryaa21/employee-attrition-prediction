@@ -3,11 +3,11 @@
 **[Try the live demo](https://srohitsuryaa21.github.io/employee-attrition-prediction/)**
 ### A Machine Learning Approach to HR Analytics
 
-![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-F7931E?logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Dataset-Kaggle-20BEFF?logo=kaggle&logoColor=white)
-![Certificate](https://img.shields.io/badge/Google_Data_Analytics-Coursera-4285F4?logo=google&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.10-ff4d1f?labelColor=0d0d0c&logo=python&logoColor=ece8df)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.x-ff4d1f?labelColor=0d0d0c&logo=scikit-learn&logoColor=ece8df)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-ff4d1f?labelColor=0d0d0c&logo=jupyter&logoColor=ece8df)
+![Kaggle](https://img.shields.io/badge/Dataset-Kaggle-ff4d1f?labelColor=0d0d0c&logo=kaggle&logoColor=ece8df)
+![Certificate](https://img.shields.io/badge/Google_Data_Analytics-Coursera-ff4d1f?labelColor=0d0d0c&logo=google&logoColor=ece8df)
 
 > **Capstone Project** — Google Data Analytics Professional Certificate, Coursera  
 > **Author:** Rohit Suryaa Saravanan  
